@@ -5,7 +5,7 @@ expr <- read.csv("data/PAAD_primary_TPM_stromaGenes_SYMBOLS.csv", row.names=1, c
 s <- read.csv("data/PAAD_primary_survivalTable.csv")
 s <- s[complete.cases(s[,c("os_days","event")]), ]
 genes <- c("ACTA2","PDGFRB","COL1A1","COL1A2","COL3A1","COL5A1","COL11A1","FN1","SPARC","DCN","LUM","TAGLN")
-refined <- c("COL1A1","COL1A2","COL3A1","COL5A1","COL11A1","FN1","LUM")
+refined <- c("COL1A2","COL3A1","COL5A1","COL11A1","FN1","LUM")
 stopifnot(all(genes %in% rownames(expr)), all(s$barcode %in% colnames(expr)), !anyDuplicated(s$barcode))
 stopifnot(nrow(s) == 161, all(s$event %in% c(0,1)), !anyDuplicated(substr(s$barcode,1,12)))
 z <- log2(as.matrix(expr[genes,s$barcode])+1)
