@@ -4,9 +4,9 @@ Pipeline for analyzing TCGA-PAAD (pancreatic ductal adenocarcinoma) bulk RNA seq
 
 ## Introduction
 
-This repository contains code files (.R) and data files (.csv) used to download, process, and analyze the TCGA-PAAD dataset. The code is written in R (version 4.3.3).
+This repository contains code files (.R) and data files (.csv) used to download, process, and analyze the TCGA-PAAD dataset. The code is written in R (version 4.6.2).
 
-The analysis included the development of a targeted 12-gene stromal activation signature, comparison with ESTIMATE-derived stromal scores, and refinement of the original signature to seven genes. Stromal activation scores were calculated using the arithmetic mean of log2(TPM + 1) transformed gene expression values. Univariable Cox proportional hazards analyses were performed to evaluate associations with overall survival in a cohort of 161 patients.
+The analysis included the development of a targeted 12-gene stromal activation signature, comparison with ESTIMATE-derived stromal scores, and refinement of the original signature to six genes. Stromal activation scores were calculated using the arithmetic mean of log2(TPM + 1) transformed gene expression values. Univariable Cox proportional hazards analyses were performed to evaluate associations with overall survival in a cohort of 161 patients.
 
 ## RStudio and package requirements
 
